@@ -1,0 +1,20 @@
+# Local builds and Blender backups
+/build/
+*.blend[0-9]*
+*.blend@
+/frames/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Keep exports out of the model project
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.m4v
+*.wav
+*.mp3
